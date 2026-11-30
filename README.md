@@ -20,6 +20,14 @@ I build hardware that flies. I design the electronics, write the firmware, model
 ## 🚁 Featured projects
 
 ### [Swashplateless Helicopter](https://github.com/AldrinNath/swashplateless-helicopter)
+
+<a href="https://github.com/AldrinNath/swashplateless-helicopter">
+  <img src="https://raw.githubusercontent.com/AldrinNath/swashplateless-helicopter/main/images/heli_side.webp" alt="Swashplateless helicopter" width="49%">
+</a>
+<a href="https://github.com/AldrinNath/swashplateless-helicopter">
+  <img src="https://raw.githubusercontent.com/AldrinNath/swashplateless-helicopter/main/images/heli_gimbal_rig.jpg" alt="Helicopter on the roll test rig" width="49%">
+</a>
+
 A single-rotor helicopter that hovers with **no swashplate and only two actuators**. Roll and pitch come from modulating the main motor's torque once per revolution. Passive hinges skewed at 45° turn that into cyclic blade pitch.
 - **Teensy 4.1 flight controller:** 4 kHz DShot motor interrupt phase-locked to an AS5047P encoder, 1 kHz attitude/yaw/governor loop
 - **Control:** RPM governor for thrust, heading-hold yaw, optical-flow + ToF altitude hold with an EKF
