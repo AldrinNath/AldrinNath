@@ -63,4 +63,12 @@ A 60–75 kV plasma arc that **plays music**. Built for the International Physic
 - Physics model: Joule heating → forced acoustic wave equation → monopole radiation, with a thermal low-pass cutoff
 - LTspice circuit simulation, COMSOL acoustic simulation, and a measured 20 Hz–20 kHz response
 
+### [Musical Tesla Coil](https://github.com/AldrinNath/musical-tesla-coil)
+
+<a href="https://github.com/AldrinNath/musical-tesla-coil">
+  <img src="https://raw.githubusercontent.com/AldrinNath/musical-tesla-coil/main/media/tesla_coil_music.gif" alt="Tesla coil playing music" width="35%">
+</a>
+
+A Tesla coil that **plays music**. An interrupter gates the coil at audio rates, with duty-cycle modulation driven straight from a laptop's audio jack. [▶ Instagram reel](https://www.instagram.com/mosfet2415/reel/DXuMZCXE2sh/)
+
 *More projects coming soon.*
