@@ -3,6 +3,7 @@
 **Embedded systems · Control engineering · Drones & rotorcraft**
 
 Department of Electronic Systems Engineering, **Indian Institute of Science (IISc), Bangalore**.
+Technical Lead of the IRC rover team and coordinator of **[Club Vicharaka](https://vicharaka.iisc.ac.in/)**, IISc's student robotics club.
 
 I build hardware that flies. I design the electronics, write the firmware, model the dynamics, and tune the controllers until it works on the real thing.
 
@@ -18,6 +19,23 @@ I build hardware that flies. I design the electronics, write the firmware, model
 | Tools & GUIs | Python (Tkinter, NumPy, Matplotlib), OriginLab, LaTeX |
 
 ## 🚁 Featured projects
+
+### [IRC Mars Rover: Team Vicharaka](https://github.com/AldrinNath/irc-rover) · [6-DOF Robotic Arm](https://github.com/AldrinNath/6dof-robotic-arm)
+
+<a href="https://github.com/AldrinNath/irc-rover">
+  <img src="https://raw.githubusercontent.com/AldrinNath/irc-rover/main/images/rover.jpg" alt="IRC rover" width="32%">
+</a>
+<a href="https://github.com/AldrinNath/irc-rover">
+  <img src="https://raw.githubusercontent.com/AldrinNath/irc-rover/main/images/pcbs.jpg" alt="Rover PCBs" width="32%">
+</a>
+<a href="https://github.com/AldrinNath/6dof-robotic-arm">
+  <img src="https://raw.githubusercontent.com/AldrinNath/6dof-robotic-arm/main/images/arm_cad.png" alt="6-DOF arm CAD" width="32%">
+</a>
+
+A four-wheel, independently steered rocker rover for the **International Rover Challenge**, with a **6-DOF arm carrying 10 kg at 1.2 m**. As **Technical Lead**, my own work covered:
+- **Motor driver boards** for the wheel DC motors and steering/arm steppers (STM32, CAN FD)
+- **Main power distribution** and wiring: 18 V 5S pack, kill switch, per-module fuses and monitoring, 5/12/18 V rails
+- **Chassis CAD** and the full **rover assembly**, plus work on the robotic arm
 
 ### [Swashplateless Helicopter](https://github.com/AldrinNath/swashplateless-helicopter)
 
