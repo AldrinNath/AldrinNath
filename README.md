@@ -88,4 +88,12 @@ A 60–75 kV plasma arc that **plays music**. Built for the International Physic
 
 A Tesla coil that **plays music**. An interrupter gates the coil at audio rates, with duty-cycle modulation driven straight from a laptop's audio jack. [▶ Instagram reel](https://www.instagram.com/mosfet2415/reel/DXuMZCXE2sh/)
 
+### [Electric Bikes](https://github.com/AldrinNath/electric-bike)
+
+<a href="https://github.com/AldrinNath/electric-bike">
+  <img src="https://raw.githubusercontent.com/AldrinNath/electric-bike/main/images/ebike_side.jpg" alt="Electric bike" width="49%">
+</a>
+
+Team Vicharaka's e-bike testbeds: a custom mild-steel frame with a **1.5 kW motor and 1 kWh LFP pack** (≈60 km/h, ≈50 km range), with onboard SOC/SOH and power logging. The research covers regen-braking battery optimisation, PI-controlled fast onboard charging and adaptive cruise control.
+
 *More projects coming soon.*
