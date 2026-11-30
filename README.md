@@ -11,11 +11,11 @@ I build hardware that flies. I design the electronics, write the firmware, model
 
 | Area | Tools |
 | --- | --- |
-| Firmware & embedded | C/C++, Arduino, Teensy, PlatformIO, SPI/I²C sensors, DShot ESC control |
+| Firmware & embedded | C/C++, STM32 (STM32CubeIDE), Microchip PIC/dsPIC (MPLAB IDE), DSP on TI LaunchPads, Arduino, Teensy, PlatformIO, SPI/I²C sensors, DShot ESC control |
 | Control & system ID | MATLAB, Python, cascaded PID, EKF, phase sweeps, chirp & step-response identification |
 | Electronics | KiCad (PCB design), LTspice (circuit simulation) |
-| Mechanical | SOLIDWORKS |
-| Drones | ArduPilot / Mission Planner |
+| Mechanical | SOLIDWORKS, Fusion 360, Ansys (FEA & simulation) |
+| Drones | Custom flight controllers, ArduPilot / Mission Planner, Betaflight |
 | Tools & GUIs | Python (Tkinter, NumPy, Matplotlib), OriginLab, LaTeX |
 
 ## 🚁 Featured projects
