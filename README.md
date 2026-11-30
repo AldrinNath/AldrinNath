@@ -34,4 +34,19 @@ A single-rotor helicopter that hovers with **no swashplate and only two actuator
 - **System ID:** phase sweeps, chirp and step tests, MATLAB models of the rotor and yaw axis
 - **Ground station:** Python GUI for live telemetry, tuning and log analysis
 
+### [MicroDrone V2.0](https://github.com/AldrinNath/microdrone)
+
+<a href="https://github.com/AldrinNath/microdrone">
+  <img src="https://raw.githubusercontent.com/AldrinNath/microdrone/main/images/microdrone.webp" alt="MicroDrone V2.0" width="49%">
+</a>
+<a href="https://github.com/AldrinNath/microdrone">
+  <img src="https://raw.githubusercontent.com/AldrinNath/microdrone/main/images/pcb_3d.webp" alt="MicroDrone flight controller PCB" width="49%">
+</a>
+
+A palm-sized quadcopter with a **custom 4-layer flight-controller PCB** I designed in KiCad.
+- **ESP32-S3** MCU with **MPU-6050** IMU, **MS5611** barometer and **HMC5883L** magnetometer on board
+- MOSFET + gate-driver stage for four brushed coreless motors
+- 1S LiPo power: TPS61023 boost to 5 V and a 3.3 V LDO
+- SPI, I²C and GPIO expansion headers for extra sensors
+
 *More projects coming soon.*
