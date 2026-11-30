@@ -49,4 +49,18 @@ A palm-sized quadcopter with a **custom 4-layer flight-controller PCB** I design
 - 1S LiPo power: TPS61023 boost to 5 V and a 3.3 V LDO
 - SPI, I²C and GPIO expansion headers for extra sensors
 
+### [Singing Flame: Musical Plasma Arc](https://github.com/AldrinNath/singing-flame)
+
+<a href="https://youtu.be/dCSxLU3q6Yo">
+  <img src="https://raw.githubusercontent.com/AldrinNath/singing-flame/main/images/arc_discharge.jpg" alt="Musical plasma arc" width="49%">
+</a>
+<a href="https://github.com/AldrinNath/singing-flame">
+  <img src="https://raw.githubusercontent.com/AldrinNath/singing-flame/main/images/setup.jpg" alt="Singing flame bench setup" width="49%">
+</a>
+
+A 60–75 kV plasma arc that **plays music**. Built for the International Physicists' Tournament (IPT) 2025. [▶ Watch it on YouTube](https://youtu.be/dCSxLU3q6Yo)
+- ZVS (Mazilli) driver + CRT flyback at ~60 kHz, audio injected through a transformer from a Class-D amp
+- Physics model: Joule heating → forced acoustic wave equation → monopole radiation, with a thermal low-pass cutoff
+- LTspice circuit simulation, COMSOL acoustic simulation, and a measured 20 Hz–20 kHz response
+
 *More projects coming soon.*
