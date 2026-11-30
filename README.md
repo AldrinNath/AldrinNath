@@ -2,27 +2,28 @@
 
 **Embedded systems · Control engineering · Drones & rotorcraft**
 
+Department of Electronic Systems Engineering, **Indian Institute of Science (IISc), Bangalore**.
+
 I build hardware that flies. I design the electronics, write the firmware, model the dynamics, and tune the controllers until it works on the real thing.
 
 ## 🔧 What I work with
 
 | Area | Tools |
 | --- | --- |
-| Firmware & embedded | C/C++, Arduino, PlatformIO, SPI sensors, DShot ESC control |
-| Control & system ID | MATLAB, Python, closed-loop control, frequency sweeps, step-response identification |
+| Firmware & embedded | C/C++, Arduino, Teensy, PlatformIO, SPI/I²C sensors, DShot ESC control |
+| Control & system ID | MATLAB, Python, cascaded PID, EKF, phase sweeps, chirp & step-response identification |
 | Electronics | KiCad (PCB design), LTspice (circuit simulation) |
 | Mechanical | SOLIDWORKS |
 | Drones | ArduPilot / Mission Planner |
-| Data & GUIs | Python, OriginLab |
+| Tools & GUIs | Python (Tkinter, NumPy, Matplotlib), OriginLab, LaTeX |
 
 ## 🚁 Featured projects
 
-### Helicopter rotor control rig
-A test rig for rotor control, built from the ground up:
-- **Motor control:** DShot ESC driving at 4 kHz
-- **Sensing:** AS5047P magnetic encoder over SPI for rotor angle
-- **System ID:** step-response and phase-sweep tests to model the dynamics (MATLAB + Python)
-- **Control:** closed-loop roll control, tracking sine references
-- **Tools:** Python GUI for live tuning and plotting
+### [Swashplateless Helicopter](https://github.com/AldrinNath/swashplateless-helicopter)
+A single-rotor helicopter that hovers with **no swashplate and only two actuators**. Roll and pitch come from modulating the main motor's torque once per revolution. Passive hinges skewed at 45° turn that into cyclic blade pitch.
+- **Teensy 4.1 flight controller:** 4 kHz DShot motor interrupt phase-locked to an AS5047P encoder, 1 kHz attitude/yaw/governor loop
+- **Control:** RPM governor for thrust, heading-hold yaw, optical-flow + ToF altitude hold with an EKF
+- **System ID:** phase sweeps, chirp and step tests, MATLAB models of the rotor and yaw axis
+- **Ground station:** Python GUI for live telemetry, tuning and log analysis
 
 *More projects coming soon.*
