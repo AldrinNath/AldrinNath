@@ -20,7 +20,7 @@ I build hardware that flies. I design the electronics, write the firmware, model
 
 ## 🚁 Featured projects
 
-### [IRC Mars Rover: Team Vicharaka](https://github.com/AldrinNath/irc-rover) · [6-DOF Robotic Arm](https://github.com/AldrinNath/6dof-robotic-arm)
+### [VYOMA: IRC Mars Rover, Team Vicharaka](https://github.com/AldrinNath/irc-rover) · [6-DOF Robotic Arm](https://github.com/AldrinNath/6dof-robotic-arm)
 
 <a href="https://github.com/AldrinNath/irc-rover">
   <img src="https://raw.githubusercontent.com/AldrinNath/irc-rover/main/images/rover.jpg" alt="IRC rover" width="32%">
@@ -32,7 +32,7 @@ I build hardware that flies. I design the electronics, write the firmware, model
   <img src="https://raw.githubusercontent.com/AldrinNath/6dof-robotic-arm/main/images/arm_cad.png" alt="6-DOF arm CAD" width="32%">
 </a>
 
-🏆 **Team Vicharaka placed 15th internationally at IRC 2026** in our debut year. Our new rover is a four-wheel, independently steered rocker for the **International Rover Challenge**, with a **6-DOF arm carrying 10 kg at 1.2 m**. As **Technical Lead**, I worked on:
+🏆 **Team Vicharaka placed 15th internationally at IRC 2026** in our debut year, with our 2025-generation rover. Our new rover, **VYOMA**, is a four-wheel, independently steered rocker for the **International Rover Challenge**, with a **6-DOF arm carrying 10 kg at 1.2 m**. As **Technical Lead**, I worked on:
 - **Rover electronics (team project):** the motor driver boards with the electronics team, plus main power distribution planning and wiring (18 V 5S pack, kill switch, per-module fuses, 5/12/18 V rails)
 - **Chassis CAD** and the full **rover assembly**, plus work on the robotic arm
 
