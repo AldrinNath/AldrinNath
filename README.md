@@ -2,7 +2,7 @@
 
 **Embedded systems · Control engineering · Drones & rotorcraft**
 
-Undergraduate at the **Indian Institute of Science (IISc), Bangalore**. 🌐 **Portfolio: [aldrinnath.github.io](https://aldrinnath.github.io)**
+**BS (Research) in Physics** at the **Indian Institute of Science (IISc), Bangalore** (2023–2027), with electives in power electronics, embedded systems, mechatronics and control. 🌐 **Portfolio: [aldrinnath.github.io](https://aldrinnath.github.io)**
 Technical Lead of the IRC rover team and coordinator of **[Club Vicharaka](https://vicharaka.iisc.ac.in/)**, IISc's student robotics club.
 
 I build hardware that flies. I design the electronics, write the firmware, model the dynamics, and tune the controllers until it works on the real thing.
